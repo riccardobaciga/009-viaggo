@@ -1,0 +1,76 @@
+:root {
+  --bs-primary: #FF7F00;   /* Arancione */
+  --bs-secondary: #00A0BF; /* Blu viagGO */
+}
+
+/* Navbar brand più evidente */
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero p.lead {
+  font-size: 1.25rem;
+  color: #555;
+}
+
+/* Card spacing */
+.card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+/* Override palette Bootstrap */
+.btn-primary,
+.bg-primary {
+  background-color: #FF7F00 !important;
+  border-color: #FF7F00 !important;
+}
+
+.text-primary {
+  color: #FF7F00 !important;
+}
+
+.bg-secondary {
+  background-color: #00A0BF !important;
+  border-color: #00A0BF !important;
+}
+
+.text-secondary {
+  color: #00A0BF !important;
+}
+
+/* Divisore sezione */
+.section-divider {
+  display: flex;
+  align-items: center;
+  margin: 3rem 0;
+}
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  flex: 1;
+  border-top: 2px solid #ddd;
+}
+.section-divider h2 {
+  margin: 0 1rem;
+  font-weight: 700;
+  color: var(--bs-secondary);
+}
+
